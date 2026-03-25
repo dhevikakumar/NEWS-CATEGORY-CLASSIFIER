@@ -1,0 +1,91 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #eef5fb;   /* sky blue */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Container */
+.container {
+    width: 420px;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    border: 1px solid #d9e2ec;
+
+    text-align: center;
+}
+
+/* Heading */
+h1 {
+    color: #2f3e46;
+    margin-bottom: 20px;
+}
+
+/* Textarea */
+textarea {
+    width: 100%;
+    height: 140px;
+
+    background: #f4f8fc;
+    color: #2f3e46;
+
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+
+    padding: 12px;
+    margin-bottom: 15px;
+
+    resize: none;
+    outline: none;
+}
+
+/* Focus */
+textarea:focus {
+    border: 1px solid #5aa9f8;
+    box-shadow: 0 0 6px rgba(90,169,248,0.3);
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+
+    background: #5aa9f8;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    cursor: pointer;
+    font-weight: 500;
+}
+
+/* Hover */
+button:hover {
+    background: #3d8ee6;
+}
+
+/* Result */
+.result {
+    margin-top: 20px;
+
+    background: #edf4fb;
+    padding: 12px;
+
+    border-radius: 8px;
+    border-left: 4px solid #5aa9f8;
+
+    color: #2f3e46;
+}

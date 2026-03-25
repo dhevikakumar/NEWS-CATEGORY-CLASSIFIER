@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>News Category Classifier</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>News Category Classifier</h1>
+        <form action="/predict" method="post">
+            <textarea name="news" placeholder="Enter news text here...">{{ news if news else '' }}</textarea>
+            <button type="submit">Predict Category</button>
+        </form>
+        {% if prediction %}
+        <div class="result">
+            <h2>Category: {{ prediction }}</h2>
+        </div>
+        {% endif %}
+    </div>
+</body>
+</html>
